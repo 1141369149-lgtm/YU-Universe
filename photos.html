@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photos | YU's Universe</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html"><span class="brand-mark">YU</span><span>YU's Universe</span></a>
+        <div class="nav-links">
+          <a class="nav-link" href="index.html" data-i18n="navHome">首页</a>
+          <a class="nav-link" href="index.html#about" data-i18n="navAbout">关于我</a>
+          <a class="nav-link" href="index.html#moments" data-i18n="navMoments">生活与灵感碎片</a>
+          <a class="nav-link is-active" href="photos.html" data-i18n="navLife">生活</a>
+          <a class="nav-link" href="articles.html" data-i18n="navInspiration">灵感</a>
+          <a class="nav-link" href="videos.html" data-i18n="navVideos">视频作品</a>
+          <a class="nav-link" href="mars.html" data-i18n="navMars">火星</a>
+          <a class="nav-link" href="index.html#contact" data-i18n="navContact">联系</a>
+        </div>
+        <div class="nav-tools">
+          <button class="tool-btn" type="button" data-lang-toggle data-i18n="langButton">EN</button>
+          <button class="tool-btn" type="button" data-theme-toggle aria-label="Toggle theme">☾</button>
+          <button class="menu-btn" type="button" data-menu-toggle aria-label="Open menu">☰</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <a class="back-link" href="index.html" data-i18n="backHome">← 返回首页</a>
+          <p class="eyebrow">Film / Polaroid / Daily</p>
+          <h1 class="page-title" data-i18n="pagePhotos">生活照片</h1>
+          <p class="lead" data-zh="从 images/moments/ 文件夹调用照片。后续把照片放进这个文件夹，并在这里继续增加同样结构的 figure 即可。" data-en="Photos are loaded from images/moments/. Add your own photos there and duplicate the same figure block when needed.">
+            从 images/moments/ 文件夹调用照片。后续把照片放进这个文件夹，并在这里继续增加同样结构的 figure 即可。
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="photo-grid">
+          <!-- 照片墙更新区：后续继续复制 figure，并替换图片路径与 caption -->
+          <figure class="polaroid" style="--r: -2.5deg"><img src="images/moments/moment-1.jpg" alt="moment 1" /><figcaption data-zh="某个黄昏" data-en="A sunset moment">某个黄昏</figcaption></figure>
+          <figure class="polaroid" style="--r: 1.5deg"><img src="images/moments/moment-2.jpg" alt="moment 2" /><figcaption data-zh="风经过窗边" data-en="Wind by the window">风经过窗边</figcaption></figure>
+          <figure class="polaroid" style="--r: -1deg"><img src="images/moments/moment-3.jpg" alt="moment 3" /><figcaption data-zh="今天的颜色" data-en="Today's color">今天的颜色</figcaption></figure>
+          <figure class="polaroid" style="--r: 2deg"><img src="images/moments/moment-4.jpg" alt="moment 4" /><figcaption data-zh="一小块快乐" data-en="A tiny happiness">一小块快乐</figcaption></figure>
+          <figure class="polaroid" style="--r: -1.8deg"><img src="images/moments/moment-5.jpg" alt="moment 5" /><figcaption data-zh="路边的光" data-en="Roadside light">路边的光</figcaption></figure>
+          <figure class="polaroid" style="--r: 1deg"><img src="images/moments/moment-6.jpg" alt="moment 6" /><figcaption data-zh="慢下来的云" data-en="Slow clouds">慢下来的云</figcaption></figure>
+          <figure class="polaroid" style="--r: -2deg"><img src="images/moments/moment-7.jpg" alt="moment 7" /><figcaption data-zh="咖啡和影子" data-en="Coffee and shadows">咖啡和影子</figcaption></figure>
+          <figure class="polaroid" style="--r: 2.3deg"><img src="images/moments/moment-8.jpg" alt="moment 8" /><figcaption data-zh="灯亮以前" data-en="Before lights on">灯亮以前</figcaption></figure>
+        </div>
+      </section>
+    </main>
+
+    <footer data-i18n="footer">把小小的闪光留在这里。</footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
